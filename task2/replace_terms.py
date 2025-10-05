@@ -3,11 +3,11 @@ import os
 import re
 
 # Загружаем словарь замен
-with open("terms_map.json", "r", encoding="utf-8") as f:
+with open("task2/terms_map.json", "r", encoding="utf-8") as f:
     terms = json.load(f)
 
-src_folder = "raw_texts"
-dst_folder = "knowledge_base"
+src_folder = "task2/raw_texts"
+dst_folder = "task2/knowledge_base"
 
 os.makedirs(dst_folder, exist_ok=True)
 
