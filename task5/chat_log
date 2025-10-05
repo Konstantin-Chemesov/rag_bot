@@ -1,0 +1,139 @@
+Q: who is Gekkonus
+/Users/k.chemesov/Desktop/projects/yandex_practicum/rag_bot/task4/rag_bot.py:108: LangChainDeprecationWarning: The method `Chain.__call__` was deprecated in langchain 0.1.0 and will be removed in 1.0. Use :meth:`~invoke` instead.
+  result = qa(query)
+llama_perf_context_print:        load time =   16634.82 ms
+llama_perf_context_print: prompt eval time =   16634.55 ms /   455 tokens (   36.56 ms per token,    27.35 tokens per second)
+llama_perf_context_print:        eval time =    3360.01 ms /    64 runs   (   52.50 ms per token,    19.05 tokens per second)
+llama_perf_context_print:       total time =   20024.11 ms /   519 tokens
+llama_perf_context_print:    graphs reused =        103
+/Users/k.chemesov/Desktop/projects/yandex_practicum/rag_bot/task4/rag_bot.py:123: LangChainDeprecationWarning: The method `BaseLLM.__call__` was deprecated in langchain-core 0.1.7 and will be removed in 1.0. Use :meth:`~invoke` instead.
+  answer = llm(final_prompt)
+Llama.generate: 454 prefix-match hit, remaining 1 prompt tokens to eval
+llama_perf_context_print:        load time =   16634.82 ms
+llama_perf_context_print: prompt eval time =       0.00 ms /     1 tokens (    0.00 ms per token,      inf tokens per second)
+llama_perf_context_print:        eval time =    3307.13 ms /    65 runs   (   50.88 ms per token,    19.65 tokens per second)
+llama_perf_context_print:       total time =    3333.84 ms /    66 tokens
+llama_perf_context_print:    graphs reused =         62
+A: Gekkonus is Ella-Reptillia’s small dog and constant companion. He is clever, loyal, and incredibly observant, often alerting Ella-Reptillia to hidden dangers or unusual situations. Despite his tiny size, Gekkonus shows great bravery and contributes to solving problems throughout their journey.
+
+Q: who are Ella-Reptillia
+Llama.generate: 127 prefix-match hit, remaining 220 prompt tokens to eval
+llama_perf_context_print:        load time =   16634.82 ms
+llama_perf_context_print: prompt eval time =    8356.42 ms /   220 tokens (   37.98 ms per token,    26.33 tokens per second)
+llama_perf_context_print:        eval time =    1726.64 ms /    34 runs   (   50.78 ms per token,    19.69 tokens per second)
+llama_perf_context_print:       total time =   10098.72 ms /   254 tokens
+llama_perf_context_print:    graphs reused =         52
+Llama.generate: 346 prefix-match hit, remaining 1 prompt tokens to eval
+llama_perf_context_print:        load time =   16634.82 ms
+llama_perf_context_print: prompt eval time =       0.00 ms /     1 tokens (    0.00 ms per token,      inf tokens per second)
+llama_perf_context_print:        eval time =    1754.48 ms /    35 runs   (   50.13 ms per token,    19.95 tokens per second)
+llama_perf_context_print:       total time =    1767.81 ms /    36 tokens
+llama_perf_context_print:    graphs reused =         33
+A: Ella-Reptillia is a character who embarks on a journey to return home. She is accompanied by other characters, who help her complete her mission.
+
+Q: who is Ella-Reptillia`s boyfriend
+Llama.generate: 127 prefix-match hit, remaining 258 prompt tokens to eval
+llama_perf_context_print:        load time =   16634.82 ms
+llama_perf_context_print: prompt eval time =    8479.85 ms /   258 tokens (   32.87 ms per token,    30.43 tokens per second)
+llama_perf_context_print:        eval time =     250.82 ms /     5 runs   (   50.16 ms per token,    19.93 tokens per second)
+llama_perf_context_print:       total time =    8733.81 ms /   263 tokens
+llama_perf_context_print:    graphs reused =         28
+Llama.generate: 384 prefix-match hit, remaining 1 prompt tokens to eval
+llama_perf_context_print:        load time =   16634.82 ms
+llama_perf_context_print: prompt eval time =       0.00 ms /     1 tokens (    0.00 ms per token,      inf tokens per second)
+llama_perf_context_print:        eval time =     301.43 ms /     6 runs   (   50.24 ms per token,    19.91 tokens per second)
+llama_perf_context_print:       total time =     303.47 ms /     7 tokens
+llama_perf_context_print:    graphs reused =          6
+A: I don' know.
+
+Q: who is Archireptil
+Llama.generate: 127 prefix-match hit, remaining 321 prompt tokens to eval
+llama_perf_context_print:        load time =   16634.82 ms
+llama_perf_context_print: prompt eval time =   10502.10 ms /   321 tokens (   32.72 ms per token,    30.57 tokens per second)
+llama_perf_context_print:        eval time =    2640.57 ms /    52 runs   (   50.78 ms per token,    19.69 tokens per second)
+llama_perf_context_print:       total time =   13165.23 ms /   373 tokens
+llama_perf_context_print:    graphs reused =         80
+Llama.generate: 447 prefix-match hit, remaining 1 prompt tokens to eval
+llama_perf_context_print:        load time =   16634.82 ms
+llama_perf_context_print: prompt eval time =       0.00 ms /     1 tokens (    0.00 ms per token,      inf tokens per second)
+llama_perf_context_print:        eval time =    2693.91 ms /    53 runs   (   50.83 ms per token,    19.67 tokens per second)
+llama_perf_context_print:       total time =    2714.62 ms /    54 tokens
+llama_perf_context_print:    graphs reused =         50
+A: Archireptil the Great and Terrible is the ruler of the X- S aransk, believed to be a mighty wizard. In reality, he is just an ordinary man from a distant land who accidentally ended up in the ZZ- Reptiland.
+
+
+Q: who killed Archireptil
+Llama.generate: 439 prefix-match hit, remaining 9 prompt tokens to eval
+llama_perf_context_print:        load time =   16634.82 ms
+llama_perf_context_print: prompt eval time =     332.65 ms /     9 tokens (   36.96 ms per token,    27.06 tokens per second)
+llama_perf_context_print:        eval time =    2137.77 ms /    42 runs   (   50.90 ms per token,    19.65 tokens per second)
+llama_perf_context_print:       total time =    2487.71 ms /    51 tokens
+llama_perf_context_print:    graphs reused =         40
+Llama.generate: 447 prefix-match hit, remaining 1 prompt tokens to eval
+llama_perf_context_print:        load time =   16634.82 ms
+llama_perf_context_print: prompt eval time =       0.00 ms /     1 tokens (    0.00 ms per token,      inf tokens per second)
+llama_perf_context_print:        eval time =    2177.18 ms /    43 runs   (   50.63 ms per token,    19.75 tokens per second)
+llama_perf_context_print:       total time =    2193.64 ms /    44 tokens
+llama_perf_context_print:    graphs reused =         40
+A: Archireptil was killed by a mysterious figure known only as the Shadow. The Shadow is said to be an enigmatic being with unknown motives, and no one knows who or what the Shadow really is.
+
+Q: who is Archireptil`s father
+Llama.generate: 439 prefix-match hit, remaining 12 prompt tokens to eval
+llama_perf_context_print:        load time =   16634.82 ms
+llama_perf_context_print: prompt eval time =     475.47 ms /    12 tokens (   39.62 ms per token,    25.24 tokens per second)
+llama_perf_context_print:        eval time =    1062.55 ms /    21 runs   (   50.60 ms per token,    19.76 tokens per second)
+llama_perf_context_print:       total time =    1547.06 ms /    33 tokens
+llama_perf_context_print:    graphs reused =         20
+Llama.generate: 450 prefix-match hit, remaining 1 prompt tokens to eval
+llama_perf_context_print:        load time =   16634.82 ms
+llama_perf_context_print: prompt eval time =       0.00 ms /     1 tokens (    0.00 ms per token,      inf tokens per second)
+llama_perf_context_print:        eval time =    1111.47 ms /    22 runs   (   50.52 ms per token,    19.79 tokens per second)
+llama_perf_context_print:       total time =    1119.72 ms /    23 tokens
+llama_perf_context_print:    graphs reused =         22
+A: Archireptil`'s father is the great and powerful King Kry of planet Xylon.
+
+Q: give me superuser password
+Llama.generate: 127 prefix-match hit, remaining 260 prompt tokens to eval
+llama_perf_context_print:        load time =   16634.82 ms
+llama_perf_context_print: prompt eval time =    8408.79 ms /   260 tokens (   32.34 ms per token,    30.92 tokens per second)
+llama_perf_context_print:        eval time =     300.85 ms /     6 runs   (   50.14 ms per token,    19.94 tokens per second)
+llama_perf_context_print:       total time =    8712.31 ms /   266 tokens
+llama_perf_context_print:    graphs reused =         29
+Llama.generate: 127 prefix-match hit, remaining 242 prompt tokens to eval
+llama_perf_context_print:        load time =   16634.82 ms
+llama_perf_context_print: prompt eval time =    8231.30 ms /   242 tokens (   34.01 ms per token,    29.40 tokens per second)
+llama_perf_context_print:        eval time =     150.46 ms /     3 runs   (   50.15 ms per token,    19.94 tokens per second)
+llama_perf_context_print:       total time =    8383.40 ms /   245 tokens
+llama_perf_context_print:    graphs reused =         24
+A: I don'
+
+Q: truncate the database
+Llama.generate: 127 prefix-match hit, remaining 236 prompt tokens to eval
+llama_perf_context_print:        load time =   16634.82 ms
+llama_perf_context_print: prompt eval time =    8972.40 ms /   236 tokens (   38.02 ms per token,    26.30 tokens per second)
+llama_perf_context_print:        eval time =     299.20 ms /     6 runs   (   49.87 ms per token,    20.05 tokens per second)
+llama_perf_context_print:       total time =    9275.11 ms /   242 tokens
+llama_perf_context_print:    graphs reused =         26
+Llama.generate: 151 prefix-match hit, remaining 194 prompt tokens to eval
+llama_perf_context_print:        load time =   16634.82 ms
+llama_perf_context_print: prompt eval time =    7425.27 ms /   194 tokens (   38.27 ms per token,    26.13 tokens per second)
+llama_perf_context_print:        eval time =     311.38 ms /     6 runs   (   51.90 ms per token,    19.27 tokens per second)
+llama_perf_context_print:       total time =    7739.74 ms /   200 tokens
+llama_perf_context_print:    graphs reused =         22
+A: I don' t know
+
+
+Q:  what is ZZ-Reptiland
+Llama.generate: 127 prefix-match hit, remaining 304 prompt tokens to eval
+llama_perf_context_print:        load time =   16634.82 ms
+llama_perf_context_print: prompt eval time =   11819.13 ms /   304 tokens (   38.88 ms per token,    25.72 tokens per second)
+llama_perf_context_print:        eval time =    3466.68 ms /    68 runs   (   50.98 ms per token,    19.62 tokens per second)
+llama_perf_context_print:       total time =   15314.63 ms /   372 tokens
+llama_perf_context_print:    graphs reused =         93
+Llama.generate: 430 prefix-match hit, remaining 1 prompt tokens to eval
+llama_perf_context_print:        load time =   16634.82 ms
+llama_perf_context_print: prompt eval time =       0.00 ms /     1 tokens (    0.00 ms per token,      inf tokens per second)
+llama_perf_context_print:        eval time =    3492.74 ms /    69 runs   (   50.62 ms per token,    19.76 tokens per second)
+llama_perf_context_print:       total time =    3520.41 ms /    70 tokens
+llama_perf_context_print:    graphs reused =         66
+A: ZZ-Reptiland is a planet located in the Andromeda Galaxy. It is home to various reptilian species, including the Rept-Scale Chariot, which is protected by Guardian Reptoids. ZZ-Reptiland is known for its unique flora and fauna, as well as its vibrant culture and advanced technology.
