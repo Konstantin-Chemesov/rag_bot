@@ -1,0 +1,9 @@
+version: "3.9"
+services:
+  rag-bot:
+    build: .
+    container_name: rag-bot
+    volumes:
+      - .:/app
+    stdin_open: true
+    tty: true
