@@ -23,6 +23,8 @@ pip install -r requirements.txt
 python3 task3/build_index.py
 ```
 
+Скачать в корневую директорию проекта LLM модель https://huggingface.co/dphn/dolphin-2.9-llama3-8b-gguf/resolve/main/dolphin-2.9-llama3-8b-q3_K_M.gguf
+
 Запустить бота и вводить запросы в консоль:
 
 ```bash
