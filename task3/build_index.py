@@ -1,13 +1,9 @@
 from langchain.embeddings import HuggingFaceEmbeddings
-
-# Используем ту же модель, что и раньше
-embeddings_model = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
-
-# Создаём FAISS индекс
 from langchain.vectorstores import FAISS
 from langchain.text_splitter import RecursiveCharacterTextSplitter
 import os
 
+embeddings_model = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
 kb_folder = "task2/knowledge_base"
 
 texts = []
